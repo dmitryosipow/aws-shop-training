@@ -13,6 +13,9 @@ export default defineConfig({
     },
   },
   plugins: [react()],
+  build: {
+    outDir: "infra/resources/build", // Set the build folder to "build"
+  },
   test: {
     globals: true,
     environment: "jsdom",
